@@ -1,69 +1,56 @@
-<div align="center">
-  <img height="200" src="https://camo.githubusercontent.com/a69ef1e4a173201181c22ac940c8b17935229d4d45ac5276631cbf4ba3d21db4/68747470733a2f2f6d69722d73332d63646e2d63662e626568616e63652e6e65742f70726f6a6563745f6d6f64756c65732f646973702f3630313031343131363737303437352e363036386265666634363430612e676966"  />
-</div>
+## Learning log
 
-###
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ffatyma"><img src="https://www.gitskins.com/api/section/hero?username=ffatyma&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235911956%3Fu%3D7751bf45d5642635f9534ed81ea9b4a3aa35577b%26v%3D4" alt="ffatyma hero visual" /></a>
+</p>
 
-<h1 align="center">hey!!</h1>
+**ffatyma** · Product-minded developer
 
-###
+## Currently learning
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=ffatyma.ffatyma&"  />
-</div>
+> 19 | CS undergrad 
 
-###
+**Learning next**
 
-<h3 align="left">˚˖✧ ABOUT ME</h3>
+👥 **4** followers · **3** following
 
-###
+## Tools I’m practicing
 
-<h3 align="left">🎀 I’m currently working on getting a bachelors degree in comp sci<br>🎀 In my free time I like reading and editing </h3>
+No public language data yet — building the first project in the open.
 
-###
+## Projects in progress
 
-<h3 align="left">˚˖✧ LANGUAGE AND TOOLS</h3>
+<details>
+<summary><b>DS-MALIK-P9-P23</b> · open source</summary>
 
-###
+This repository contains solutions for programs 9–23 from D.S. Malik’s C++ Programming: From Problem Analysis to Program Design. Each program includes clean and well-commented code . The goal is to help learners compare, explore, and strengthen their understanding of C++.<br/>
+⭐ 0 · 🍴 0
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="40" alt="canva logo"  />
-</div>
+[View repository](https://github.com/ffatyma/DS-MALIK-P9-P23)
+</details>
 
-###
+## Progress so far
 
-<h3 align="left">˚˖✧ MY STATS</h3>
+- **Current streak:** 1 days
+- **Longest streak:** 1 days
+- **Active days:** 4 days
 
-###
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ffatyma&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235911956%3Fu%3D7751bf45d5642635f9534ed81ea9b4a3aa35577b%26v%3D4" alt="ffatyma stats visual" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ffatyma&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
+## Learning streak
 
-###
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ffatyma&theme=neon" alt="ffatyma contribution activity" />
+</p>
 
-<h3 align="left">˚˖✧ SOCIALS</h3>
+## Say hello
 
-###
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=ffatyma&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235911956%3Fu%3D7751bf45d5642635f9534ed81ea9b4a3aa35577b%26v%3D4" alt="ffatyma social visual" />
+</p>
 
-<div align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-</div>
+<a href="https://github.com/ffatyma">GitHub</a>
 
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ffatyma/ffatyma/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ffatyma/ffatyma/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ffatyma/ffatyma/output/pacman-contribution-graph.svg">
-</picture>
-
-###
+<p align="center"><sub>ffatyma · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ffatyma">GitSkins</a></sub></p>
